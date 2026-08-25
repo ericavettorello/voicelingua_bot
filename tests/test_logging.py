@@ -32,7 +32,7 @@ from app.logging_config import (
 from app.services.translation_service import TranslationServiceError, translate_text
 
 
-FAKE_TELEGRAM_TOKEN = "123456789:AA-FAKESECRET_k1l2m3n4o5p6q7r8s9t0"
+FAKE_TELEGRAM_TOKEN = "fake-telegram-token-for-log-redaction"
 FAKE_OPENAI_KEY = "sk-proj-examplekeyforredacttest0001"
 USER_TEXT = "секретный текст пользователя для проверки журнала"
 
